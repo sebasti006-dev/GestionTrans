@@ -9,5 +9,8 @@ package ec.edu.espoch.gestiontrans.daoInterface;
  * @author Sebas
  */
 public interface DaoServicioEjecutivo {
-    
+
+    public double costoBaseOperacion();
+
+    public void mostrarInfo();
 }
